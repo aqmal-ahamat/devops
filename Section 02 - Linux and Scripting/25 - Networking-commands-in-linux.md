@@ -77,7 +77,7 @@ SSH (Secure Shell) establishes an encrypted connection to a remote machine.
 - **Common Options:**
     - `-O <filename>`: Save file with a specific name.
     - `-P <directory>`: Save to a specific directory.
-    - `-c`: Resume a partially downloaded file.
+    - `-nc`: Resume a partially downloaded file.
     - `-r`: Recursive download (for mirroring).
 
 ### 6. DNS Query (`dig`)
